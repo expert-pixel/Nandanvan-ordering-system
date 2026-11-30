@@ -1,0 +1,21 @@
+# dependencies
+node_modules/
+# build output
+dist/
+.wrangler/
+# secrets - NEVER commit these
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+supabase/.temp/
+supabase/.branches/
+service-role*
+# os / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+npm-debug.log*
